@@ -17,7 +17,7 @@ This is not a simple threshold alert system - Gemini actually reasons about **wh
 | Layer | Technology |
 |---|---|
 | AI Agent | LangChain ReAct Agent |
-| LLM | Google Gemini 1.5 Flash |
+| LLM | Google Gemini 2.5 Flash Lite|
 | Data Warehouse | Google BigQuery |
 | Pipeline | Python (Faker + BQ SDK) |
 | Email Alerts | smtplib (Gmail SMTP) |
