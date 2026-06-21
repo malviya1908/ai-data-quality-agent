@@ -1,0 +1,12 @@
+.env
+data-agent-venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+.vscode/
+.DS_Store
+Thumbs.db
